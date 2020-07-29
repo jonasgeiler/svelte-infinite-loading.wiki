@@ -10,15 +10,14 @@
 # API
 - [[Props]]
     * [distance](Props#distance)
-    * [distance](https://github.com/Skayo/svelte-infinite-loading/wiki/Props#distance)
-    * [spinner](https://github.com/Skayo/svelte-infinite-loading/wiki/Props#spinner)
-    * [direction](https://github.com/Skayo/svelte-infinite-loading/wiki/Props#direction)
-    * [forceUseInfiniteWrapper](https://github.com/Skayo/svelte-infinite-loading/wiki/Props#forceUseInfiniteWrapper)
-    * [identifier](https://github.com/Skayo/svelte-infinite-loading/wiki/Props#identifier)
+    * [spinner](Props#spinner)
+    * [direction](Props#direction)
+    * [forceUseInfiniteWrapper](Props#forceUseInfiniteWrapper)
+    * [identifier](Props#identifier)
 - [[Events]]
-    * [infinite](https://github.com/Skayo/svelte-infinite-loading/wiki/Events#infinite)
+    * [infinite](Events#infinite)
 - [[Slots]]
-    * [noResults](https://github.com/Skayo/svelte-infinite-loading/wiki/Events#noResults)
-    * [noMore](https://github.com/Skayo/svelte-infinite-loading/wiki/Events#noMore)
-    * [error](https://github.com/Skayo/svelte-infinite-loading/wiki/Events#error)
-    * [spinner](https://github.com/Skayo/svelte-infinite-loading/wiki/Events#spinner)
+    * [noResults](Slots#noResults)
+    * [noMore](Slots#noMore)
+    * [error](Slots#error)
+    * [spinner](Slots#spinner)
