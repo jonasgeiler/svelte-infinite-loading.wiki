@@ -5,19 +5,20 @@
 - [[Building a Hacker News App]]
 - [[Adding Filters]]
 - [[Switching to Top Direction Scroll]]
-- [[Customize Load Messages]]
+- [[Customizing Load Messages]]
 
 # API
 - [[Props]]
-    * distance
-    * spinner
-    * direction
-    * forceUseInfiniteWrapper
-    * identifier
+    * [distance](Props#distance)
+    * [distance](https://github.com/Skayo/svelte-infinite-loading/wiki/Props#distance)
+    * [spinner](https://github.com/Skayo/svelte-infinite-loading/wiki/Props#spinner)
+    * [direction](https://github.com/Skayo/svelte-infinite-loading/wiki/Props#direction)
+    * [forceUseInfiniteWrapper](https://github.com/Skayo/svelte-infinite-loading/wiki/Props#forceUseInfiniteWrapper)
+    * [identifier](https://github.com/Skayo/svelte-infinite-loading/wiki/Props#identifier)
 - [[Events]]
-    * infinite
+    * [infinite](https://github.com/Skayo/svelte-infinite-loading/wiki/Events#infinite)
 - [[Slots]]
-    * noResults
-    * noMore
-    * error
-    * spinner
+    * [noResults](https://github.com/Skayo/svelte-infinite-loading/wiki/Events#noResults)
+    * [noMore](https://github.com/Skayo/svelte-infinite-loading/wiki/Events#noMore)
+    * [error](https://github.com/Skayo/svelte-infinite-loading/wiki/Events#error)
+    * [spinner](https://github.com/Skayo/svelte-infinite-loading/wiki/Events#spinner)
