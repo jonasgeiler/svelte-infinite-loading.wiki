@@ -1,5 +1,5 @@
 <p align="center"><img src="https://raw.githubusercontent.com/Skayo/svelte-infinite-loading/master/assets/InfiniteLogo.svg" alt="InfiniteLogo" width="210"></p>
-<h2 align="center">Wiki</h2>
+<h2 align="center">Documentation</h2>
 
 ### Guide
 - [[Getting Started]]
