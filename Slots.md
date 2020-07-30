@@ -5,14 +5,14 @@
 - Default: `No results :(`
 - Details: 
 
-This message will be displayed when there is no data, which means that we have called the 'InfiniteEvent.details.complete' method, before ever calling the 'InfiniteEvent.details.loaded' method.
+This message will be displayed when there is no data, which means that we have called the `InfiniteEvent.details.complete` method, before ever calling the `InfiniteEvent.details.loaded` method.
 
 ### noMore
 
 - Default: `No more data :)`
 - Details: 
 
-This message will be displayed when there is no more data, which means we have called the 'InfiniteEvent.details.loaded' method at least once before calling the 'InfiniteEvent.details.complete' method.
+This message will be displayed when there is no more data, which means we have called the `InfiniteEvent.details.loaded` method at least once before calling the `InfiniteEvent.details.complete` method.
 
 ### error
 
