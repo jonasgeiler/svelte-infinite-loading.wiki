@@ -13,7 +13,7 @@ The `infinite` event will be fired if the scroll distance is less than this valu
 - Available: `default` | `spiral` | `circles` | `bubbles` | `wavedots`
 - Details: 
 
-This property is used to set the loading animation, you can choose one from the internal spinners that you like. You can also use your own with the [spinner slot](Slots#spinner).
+This property is used to set the loading animation, you can choose one of the internal spinners that you like. You can also use your own with the [spinner slot](Slots#spinner).
 
 - See also: [[Customizing Load Messages]]
 
