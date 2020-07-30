@@ -2,7 +2,7 @@
 <h2 align="center">svelte-infinite-loading</h2>
 <p align="center">Documentation</p>
 
-### Content
+### Contents
 
 #### Guide
 - [[Getting Started]]
