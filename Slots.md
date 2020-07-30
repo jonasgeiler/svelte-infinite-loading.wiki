@@ -23,7 +23,7 @@ This message will be displayed when loading has failed, which means that we have
 
 ### spinner
 
-- Default: `Internal Spinner`
+- Default: `Built-in Spinner of choice`
 - Details: 
 
 This slot will be displayed when loading data, you can also use your own spinner here.
