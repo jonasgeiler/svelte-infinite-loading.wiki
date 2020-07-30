@@ -1,13 +1,13 @@
-# Contents
+## Documentation
 
-## Guide
+### Guide
 - [[Getting Started]]
 - [[Building a Hacker News App]]
 - [[Adding Filters]]
 - [[Switching to Top Direction Scroll]]
 - [[Customizing Load Messages]]
 
-## API
+### API
 - [[Props]]
     * [distance](Props#distance)
     * [spinner](Props#spinner)
