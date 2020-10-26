@@ -1,6 +1,6 @@
 ### infinite
 
-- Argument: `event: CustomEvent`
+- Argument: `event: InfiniteEvent`
 - Details:
 
 This event will be fired when the scroll distance is less than the `distance` property, the component will pass an object with some methods to change the loading status through the detail property of the `CustomEvent` object.
