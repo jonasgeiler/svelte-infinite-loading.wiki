@@ -3,7 +3,7 @@
 - Argument: `event: InfiniteEvent`
 - Details:
 
-This event will be fired when the scroll distance is less than the `distance` property, the component will pass an object with some methods to change the loading status through the detail property of the `CustomEvent` object.
+This event will be fired when the scroll distance is less than the `distance` property, the component will pass an object with some methods to change the loading status using the methods in the `detail` object of the `InfiniteEvent`.
 
 If you inform the component that loading the data was successful and the first screen was not be filled up, the `infinite` event will be fired again, otherwise, the component will hide the loading animation and continue to listen to a scroll event.
 
