@@ -7,6 +7,10 @@ This event will be fired when the scroll distance is less than the `distance` pr
 
 If you inform the component that loading the data was successful and the first screen was not be filled up, the `infinite` event will be fired again, otherwise, the component will hide the loading animation and continue to listen to a scroll event.
 
+#### InfiniteEvent.details.loaded
+
+Inform the component that this loading has been successful. The infinite event will be fired again if the first screen was not be filled up, otherwise, the component will hide the loading animation and continue to listen to scroll events.
+
 #### InfiniteEvent.details.complete
 
 Inform the component that all the data has been loaded successfully. If the `InfiniteEvent.details.loaded` method has not been called before this, the content of the `noResults` slot will be displayed, otherwise, the content of the `noMore` slot will be displayed.
