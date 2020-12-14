@@ -31,7 +31,7 @@ From CDN (via [unpkg](https://unpkg.com/)):
 ## Import
 
 Just import it as a svelte component:
-```html
+```svelte
 <script>
   import InfiniteLoading from 'svelte-infinite-loading';
 </script>
